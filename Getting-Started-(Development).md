@@ -70,26 +70,3 @@
 	//run Celery worker and beat server
 	celery -A contestsuite worker -l info
 	celery -A contestsuite beat -l info
-
-
-# Useful commands
-## Reset DB
-	DROP DATABASE contestsuite;
-	
-## Register new static files
-	python3 manage.py collectstatic
-
-## Django interactive shell
-	python3 manage.py shell
-
-## Make new migrations
-	python3 manage.py makemigrations
-	python3 manage.py migrate
-
-## Clear migrations
-	find . -path "*/migrations/*.py" -not -name "__init__.py" -delete
-	find . -path "*/migrations/*.pyc"  -delete
-
-## Updating requirements
-	pipenv lock -r > requirements.txt
-	pipenv lock -r --dev > dev-requirements.txt
