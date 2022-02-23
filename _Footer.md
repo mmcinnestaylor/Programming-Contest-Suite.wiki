@@ -1,1 +1,1 @@
-[ACM at FSU](https://fsu.acm.org)
+[Chapter Website](https://fsu.acm.org)
