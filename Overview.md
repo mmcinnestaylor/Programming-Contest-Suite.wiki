@@ -1,4 +1,4 @@
-# Programming Contest Suite v2
+# About  
 This suite is the spiritual successor of ACM @ FSU's [Contest Server](https://github.com/FSU-ACM/Contest-Server) developed by [Andrew Sosa](https://github.com/andrewsosa). The suite is comprised of two major components: the registration/management app and the jury system. Our jury system utilizes the [DOMjudge Server & Judgehost Docker images](https://hub.docker.com/u/domjudge#!). The registration/management app utilizes the following frameworks and tools:
 
 - [Django](https://www.djangoproject.com/)
@@ -10,8 +10,4 @@ This suite is the spiritual successor of ACM @ FSU's [Contest Server](https://gi
 - [Flower](https://flower.readthedocs.io/en/latest/)
 
 
-
-## Developers
-
-## Users
 
