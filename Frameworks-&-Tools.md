@@ -1,4 +1,3 @@
-# Frameworks & Tools  
 
 - [Django](https://www.djangoproject.com/)
 - [Bootstrap 4](https://getbootstrap.com)
