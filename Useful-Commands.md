@@ -16,7 +16,7 @@
 ## Pipenv
 ### Update requirements
 	pipenv lock -r > requirements.txt
-	pipenv lock -r --dev > dev-requirements.txt
+	pipenv lock -r --dev > requirements-dev.txt
 
 ## SQL
 ## Reset DB
