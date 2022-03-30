@@ -6,10 +6,6 @@
 	python3 manage.py makemigrations
 	python3 manage.py migrate
 
-### Clear migrations
-	find . -path "*/migrations/*.py" -not -name "__init__.py" -delete
-	find . -path "*/migrations/*.pyc"  -delete
-
 ### Interactive shell
 	python3 manage.py shell
 
