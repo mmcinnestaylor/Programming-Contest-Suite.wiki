@@ -1,28 +1,50 @@
-[Pipenv](https://pipenv.kennethreitz.org/en/latest/)
+# Introduction
+The project can run directly on the host machine, or from within a development Docker environment. The Docker deployment is strongly recommended.
 
-## Installation
-### As we are still in development, these steps will get the dev environment working
-
-	/** Linux users **/
-	sudo apt install mariadb-server libmariadbclient-dev redis-server rabbitmq-server
+# Clone Project Repository
 	
-	sudo systemctl enable mariadb-server
-	sudo systemctl start mariadb-server
+	git clone https://github.com/FSU-ACM/Programming-Contest-Suite.git
 
-	sudo systemctl enable redis-server
-	sudo systemctl start redis-server
+# Project Dependencies
+We use [Pipenv](https://pipenv.kennethreitz.org/en/latest/) to manage the project's dependencies.
 
-	sudo systemctl enable rabbitmq-server
-	sudo systemctl start rabbitmq-server
+### Update requirements
+The project's Pipfile and other manifest files are located in the root directory.
+#### Installing a main project dependency
+
+	pipenv install <package name> 
+	pipenv lock -r > requirements.txt
+
+#### Installing a dependency only used in development
+
+	pipenv install --dev <package name>
+	pipenv lock -r --dev > requirements-dev.txt 
+
+ 
+# Docker
+## Deploy project
+You'll need to install [Docker](https://www.docker.com/get-started/) on your development machine.
+
+Navigate to the development deployment folder.  
+
+	cd Programming-Contest-Suite/deploy/dev/
+
+Run project
+
+	sudo docker-compose up --build
+## Make project migrations
+After making changes to any of the project's models, a database migration must be applied.
+
+### Access container commandline
+	sudo docker exec -it <container_id> /bin/bash/
 
 
-	/** macOS users **/
-	brew install mariadb redis rabbitmq
-	
-	brew services start mariadb
-	brew services start redis
-	brew services start rabbitmq
+## Direct
+You will need to download and run MariaDB, RabbitMQ, and Redis on your machine. 
 
+Assuming you are using Pipenv for environment virtualization:
+
+	sudo docker-compose up --build  
 
 ### Getting Pipenv
 	pip install --user pipenv
@@ -45,9 +67,6 @@
 	CREATE USER dev@localhost IDENTIFIED BY 'seminoles';
 	GRANT ALL PRIVILEGES ON contestsuite.* TO dev@localhost;
 	FLUSH PRIVILEGES;
-
-## Setup .env file
-### lives in /src/contestsuite/
 
 
 ## Run server
