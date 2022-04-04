@@ -1,5 +1,5 @@
 # Introduction
-The project can run directly on the host machine, or from within a development Docker environment. The Docker deployment is strongly recommended.
+The project can be most easily developed in a Pipenv virtual environment, or from within a development Docker environment. The Docker deployment is strongly recommended.
 
 # Clone Project Repository
 	
@@ -8,14 +8,14 @@ The project can run directly on the host machine, or from within a development D
 # Project Dependencies
 We use [Pipenv](https://pipenv.kennethreitz.org/en/latest/) to manage the project's dependencies.
 
-### Update requirements
+## Update requirements
 The project's Pipfile and other manifest files are located in the root directory.
-#### Installing a main project dependency
+### Installing a main project dependency
 
 	pipenv install <package name> 
 	pipenv lock -r > requirements.txt
 
-#### Installing a dependency only used in development
+### Installing a dependency only used in development
 
 	pipenv install --dev <package name>
 	pipenv lock -r --dev > requirements-dev.txt 
@@ -39,7 +39,7 @@ After making changes to any of the project's models, a database migration must b
 	sudo docker exec -it <container_id> /bin/bash/
 
 
-## Direct
+# Pipenv
 You will need to download and run MariaDB, RabbitMQ, and Redis on your machine. 
 
 Assuming you are using Pipenv for environment virtualization:
