@@ -9,7 +9,4 @@
 ### Interactive shell
 	python3 manage.py shell
 
-## SQL
-## Reset DB
-	DROP DATABASE contestsuite;
 	
