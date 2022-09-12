@@ -13,13 +13,18 @@ The project's Pipfile and other manifest files are located in the root directory
 ### Installing a main project dependency
 
 	pipenv install <package name> 
-	pipenv lock -r > requirements.txt
 
 ### Installing a dependency only used in development
 
 	pipenv install --dev <package name>
-	pipenv lock -r --dev > requirements-dev.txt 
 
+### Updating the requirements.txt file
+
+	pipenv requirements > requirements.txt 
+
+### Updating the requirements-dev.txt file
+
+	pipenv requirements --dev > requirements-dev.txt 
  
 # Docker
 ## Deploy project
